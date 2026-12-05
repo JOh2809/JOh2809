@@ -18,9 +18,9 @@ Notes on using a hash map to store vertices, why duplicate keys can overwrite ve
 
 ## Technical interests:
 
-**Backend systems and databases.** I use Python and SQL to investigate data discrepancies and am developing my skills in Java and PostgreSQL, especially transactions and query performance.
-**Data and applied machine learning.** I’m interested in how data quality, feature selection, and evaluation affect whether a model is useful. In a healthcare analytics capstone, I explored these questions with public Medicare inpatient data.
-**Application development.** I’ve worked with Flutter, Dart, Firebase, REST APIs, and Git. I’m interested in making data and authentication workflows easier to test and debug.
+Backend systems and databases. I use Python and SQL to investigate data discrepancies and am developing my skills in Java and PostgreSQL, especially transactions and query performance.
+Data and applied machine learning. I’m interested in how data quality, feature selection, and evaluation affect whether a model is useful. In a healthcare analytics capstone, I explored these questions with public Medicare inpatient data.
+Application development.I’ve worked with Flutter, Dart, Firebase, REST APIs, and Git. I’m interested in making data and authentication workflows easier to test and debug.
 
 ## What I’m working toward
 I am working towards on mastering AI technology and could computing and cloud security. 
