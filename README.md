@@ -2,7 +2,7 @@
 
 I’m a software engineer and technology solutions analyst pursuing an M.S. in Computer Science & Artificial Intelligence at Boston University. I earned my B.S. in Computer Science with a mathematics minor at the University of Minnesota Duluth. My work spans application debugging, data validation, and reporting, and I’m interested in how those practices make software easier to trust and maintain.
 
- [Résumé (PDF)](./Software_Engineer_Kane_John.pdf)
+
 
   [LinkedIn](https://www.linkedin.com/in/kane-john/)
 
@@ -23,5 +23,4 @@ Notes on using a hash map to store vertices, why duplicate keys can overwrite ve
 **Application development.** I’ve worked with Flutter, Dart, Firebase, REST APIs, and Git. I’m interested in making data and authentication workflows easier to test and debug.
 
 ## What I’m working toward
-
-My goal is to build reliable backend and data systems and apply machine learning where it can answer a clear question. As I progress through the graduate program, I plan to document one end-to-end project with setup instructions, tests, and an explanation of the tradeoffs I made.
+I am working towards on mastering AI technology and could computing and cloud security. 
